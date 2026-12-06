@@ -5,12 +5,8 @@
 <h1 align="center">Production Readiness Skill</h1>
 
 <p align="center">
-  <em>Dedicated to the people who build the first version and the people who keep it running.</em>
-</p>
-
-<p align="center">
-  <strong>Can one customer open another customer’s record?</strong><br>
-  Give Claude Code or Codex a playbook for secure builds, targeted fixes, and launch reviews backed by evidence.
+  <strong>Build, harden, and review web apps and APIs for production.</strong><br>
+  Use Claude Code or Codex to apply security and privacy controls, verify reliability and recovery, and identify release blockers with evidence.
 </p>
 
 <p align="center">
@@ -100,15 +96,6 @@ Follow the invocation with a task, for example `Review account settings for acce
 | [Feature-specific checks](skills/production-readiness/references/feature-specific-checks.md) | Payments, uploads, AI, real-time services, support tools, public content |
 
 ## Try an example
-
-<details>
-<summary><strong>Can a customer open another customer’s record?</strong></summary>
-
-> Review access to account profiles. Check that the server enforces record ownership for reads and writes, and verify that a denied write leaves the record unchanged.
-
-The skill looks for the server-side permission check and verifies allowed and denied behavior with synthetic users. It also checks related list and export paths when they’re in scope. See the [maintainer scenario](evals/cross-tenant-access.md).
-
-</details>
 
 <details>
 <summary><strong>Build a feature with secure defaults</strong></summary>
